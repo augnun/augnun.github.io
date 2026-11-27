@@ -3,7 +3,7 @@ description: "Build a Zola site using a specific Zola version and upload a GitHu
 
 inputs:
   zola_version:
-    description: "Zola version tag (e.g. v0.22.0)"
+    description: "Zola version tag (e.g. v0.23.6)"
     required: true
 
   working_directory:

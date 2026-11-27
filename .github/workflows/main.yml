@@ -28,11 +28,12 @@ jobs:
         uses: actions/checkout@v4
         with:
           # Fetches the theme submodule so Zola can build it
-          submodules: recursive 
+          submodules: recursive
+          lfs: true
 
       - name: Build Zola Site
         # Uses the exact Docker image from your logs
-        run: docker run -v ${{ github.workspace }}:/workspace -w /workspace ghcr.io/getzola/zola:v0.22.0 build
+        run: docker run -v ${{ github.workspace }}:/workspace -w /workspace ghcr.io/getzola/zola:v0.23.6 build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
