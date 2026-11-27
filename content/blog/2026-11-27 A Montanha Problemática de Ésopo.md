@@ -15,4 +15,12 @@ O _rap_ é um gênero musical que bebe muito de influências e derivações. Ach
 
 
 
-Recentemente o Aesop Rock e o Blockhead se juntaram e lançaram [Trouble Mountain](https://en.wikipedia.org/wiki/Trouble_Mountain), sua segunda colaboração.
+Recentemente o Aesop Rock e o Blockhead se juntaram e lançaram [Trouble Mountain](https://en.wikipedia.org/wiki/Trouble_Mountain), sua segunda colaboração. É um discaço!
+
+> Back at shmubble shmountain
+> It's becoming clear I may not get to make my dumb announcement
+> Even with the muscle, the puzzle has him surrounded
+> I'm in trouble, maybe trouble isn't meant to be surmounted
+> Trouble is not a mountain, it's a bout of misfortune
+
+{{ <youtube video_id="br2IbQW1BRo" title="Aesop Rock x Blockhead - Coyote Summer (feat. Hanni El Khatib)"/>}}
